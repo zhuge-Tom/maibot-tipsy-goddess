@@ -1,0 +1,5 @@
+[ssh]
+host = "game.example.com"
+port = 22
+user = "gameuser"
+use_agent = false

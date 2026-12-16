@@ -1,0 +1,3 @@
+[submodule "tipsy-goddess-mcp"]
+    path = tipsy-goddess-mcp
+    url = https://github.com/yuchen-ya/tipsy-goddess-mcp.git

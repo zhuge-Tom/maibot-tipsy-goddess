@@ -1,0 +1,11 @@
+owner_qq = ""
+model = "planner"
+
+relay_host = "127.0.0.1"
+relay_port = 17852
+persona = "自然、简短，喜欢和对手开玩笑。"
+persona_api = ""
+sync_memory = true
+
+[plugin]
+config_version = "1.0.0"
